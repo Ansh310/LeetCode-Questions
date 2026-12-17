@@ -106,6 +106,7 @@ I will upload all my LeetCode Solutions here.
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ansh310/LeetCode-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3838-weighted-word-mapping](https://github.com/Ansh310/LeetCode-Questions/tree/master/3838-weighted-word-mapping) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ansh310/LeetCode-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ansh310/LeetCode-Questions/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
@@ -585,6 +586,7 @@ I will upload all my LeetCode Solutions here.
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ansh310/LeetCode-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ansh310/LeetCode-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
