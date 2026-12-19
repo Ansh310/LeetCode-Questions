@@ -91,6 +91,7 @@ I will upload all my LeetCode Solutions here.
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Ansh310/LeetCode-Questions/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ansh310/LeetCode-Questions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ansh310/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3531-count-covered-buildings](https://github.com/Ansh310/LeetCode-Questions/tree/master/3531-count-covered-buildings) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/Ansh310/LeetCode-Questions/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
@@ -226,6 +227,7 @@ I will upload all my LeetCode Solutions here.
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/Ansh310/LeetCode-Questions/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Ansh310/LeetCode-Questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ansh310/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/Ansh310/LeetCode-Questions/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3685-subsequence-sum-after-capping-elements](https://github.com/Ansh310/LeetCode-Questions/tree/master/3685-subsequence-sum-after-capping-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ansh310/LeetCode-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -515,6 +517,7 @@ I will upload all my LeetCode Solutions here.
 | [1732-find-the-highest-altitude](https://github.com/Ansh310/LeetCode-Questions/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/Ansh310/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Ansh310/LeetCode-Questions/tree/master/2483-minimum-penalty-for-a-shop) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ansh310/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Ansh310/LeetCode-Questions/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ansh310/LeetCode-Questions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Union Find
@@ -679,4 +682,8 @@ I will upload all my LeetCode Solutions here.
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Ansh310/LeetCode-Questions/tree/master/0486-predict-the-winner) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ansh310/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
