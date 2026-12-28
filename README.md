@@ -112,6 +112,7 @@ I will upload all my LeetCode Solutions here.
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ansh310/LeetCode-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ansh310/LeetCode-Questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ansh310/LeetCode-Questions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ansh310/LeetCode-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -530,6 +531,7 @@ I will upload all my LeetCode Solutions here.
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ansh310/LeetCode-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Ansh310/LeetCode-Questions/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ansh310/LeetCode-Questions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ansh310/LeetCode-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Union Find
 |  |
 | ------- |
